@@ -11,7 +11,7 @@ A simple Django web app that simulates a **full IPL-style tournament** and displ
 ---
 
 ## 🚀 Live Demo
-👉 [Play the Tournament Here](https://your-live-link-here.com)  
+👉 [Play the Tournament Here](https://sujit10x12.pythonanywhere.com/)  
 
 ---
 
